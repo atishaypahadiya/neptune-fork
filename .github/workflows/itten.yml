@@ -41,7 +41,7 @@ jobs:
           persist-credentials: false
       # site/ is the page as it is served; the JavaScript renders the same page the Pages build
       # prerenders (tools/prerender_site.py).
-      - uses: atishaypahadiya/itten@f79c18f42366ada0132fdd334097b48d35dc0b60  # v0.3.5
+      - uses: atishaypahadiya/itten@ca057e4b28f5fec65b3423ef92253c035d7dbfb6  # v0.5.0
         with:
           static-dir: site
           pages: |
