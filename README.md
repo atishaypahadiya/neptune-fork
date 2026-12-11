@@ -84,7 +84,7 @@ uv run python examples/toy_fit.py             # a few minutes, one core
 
 ## Prior work
 
-Reconstructing Neptune from Uranus is well-trodden ground. The closest work:
+Reconstructing Neptune from Uranus has been done before. The closest work:
 
 - [discoverneptune](https://jbwhit.github.io/discoverneptune/) (Whitmore, 2026) is a REBOUND reconstruction fitted to JPL-derived annual longitudes.
 - Lai, Lam & Young (1990) is cited as giving the forward and inverse treatment of Uranus's perturbations by Neptune; I have read only its abstract.
