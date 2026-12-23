@@ -1,4 +1,6 @@
-# neptune-fork
+# neptune-fork: rebuilding Le Verrier's 1846 prediction of Neptune
+
+neptune-fork is a Bayesian reconstruction of the calculation that found Neptune. The "fork" is the choice an astronomer faces when an orbit drifts: a hidden planet, a different law of gravity, or bad data.
 
 **In 1846, Urbain Le Verrier worked out where an unseen planet had to be from small errors in Uranus's orbit. Astronomers pointed a telescope there and found Neptune. I rebuilt his prediction from his own 279 observations, with an orbit integrator I wrote for this and Bayesian inference. The model is never told Neptune exists. On the night Neptune was found, it puts the planet at 325.8° (68 % interval 323.6°–327.8°); Neptune was at 325.87°.**
 
